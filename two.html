@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Quiz</title>
+    <link rel="stylesheet" href="two.css">
+</head>
+<body>
+    <div class="quiz-box">
+        <h2>Simple Quiz</h2>
+
+        <!-- Question 1 -->
+        <p>1. What is your gender?</p>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+
+        <!-- Question 2 -->
+        <p>2. Are you employed?</p>
+        <label><input type="radio" name="employed" value="yes"> Yes</label>
+        <label><input type="radio" name="employed" value="no"> No</label>
+
+        <!-- Question 3 -->
+        <p>3. Do you have a disability?</p>
+        <label><input type="radio" name="disability" value="yes"> Yes</label>
+        <label><input type="radio" name="disability" value="no"> No</label>
+
+        <br><br>
+        <button onclick="checkAnswers()">Submit</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="two.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+textarea {
+    width: 250px;
+    height: 80px;
+    padding: 5px;
+    font-size: 14px;
+}
+
+#count {
+    font-size: 14px;
+    color: gray;
+}
